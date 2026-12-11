@@ -1,0 +1,19 @@
+date,platform,campaign_id,ad_id,ad_name,hook,angle,spend,impressions,clicks,orders,confirmed_orders,delivered_orders,revenue_delivered,currency
+2026-11-28,meta,meta-cmp-01,M-101,Galaxy demo (Meta),Your room becomes a galaxy in 5 minutes,demonstration,39.50,8800,262,11,9,6,138.00,USD
+2026-11-28,meta,meta-cmp-01,M-102,Bored at home (Meta),Bored at home every single night?,problem_solution,34.00,7900,118,6,4,3,69.00,USD
+2026-11-28,meta,meta-cmp-02,M-103,Happy families (Meta),"10,000 families already love it",social_proof,30.00,7000,141,10,3,1,23.00,USD
+2026-11-28,tiktok,tt-cmp-01,T-201,Galaxy demo (TikTok),Your room becomes a galaxy in 5 minutes,demonstration,44.00,19500,490,14,11,8,184.00,USD
+2026-11-28,tiktok,tt-cmp-01,T-202,Mystery unboxing (TikTok),You will not believe what arrived today,curiosity,25.00,15000,88,4,3,2,46.00,USD
+2026-11-28,tiktok,tt-cmp-02,T-203,Pay on delivery price (TikTok),"Only $23, you pay when it arrives",price_value,25.00,9000,108,5,3,0,0.00,USD
+2026-11-29,meta,meta-cmp-01,M-101,Galaxy demo (Meta),Your room becomes a galaxy in 5 minutes,demonstration,41.00,9300,281,12,10,7,161.00,USD
+2026-11-29,meta,meta-cmp-01,M-102,Bored at home (Meta),Bored at home every single night?,problem_solution,35.00,8100,124,6,4,3,69.00,USD
+2026-11-29,meta,meta-cmp-02,M-103,Happy families (Meta),"10,000 families already love it",social_proof,31.00,7200,150,9,3,1,23.00,USD
+2026-11-29,tiktok,tt-cmp-01,T-201,Galaxy demo (TikTok),Your room becomes a galaxy in 5 minutes,demonstration,46.00,20500,520,15,12,9,207.00,USD
+2026-11-29,tiktok,tt-cmp-01,T-202,Mystery unboxing (TikTok),You will not believe what arrived today,curiosity,24.00,14500,85,4,3,2,46.00,USD
+2026-11-29,tiktok,tt-cmp-02,T-203,Pay on delivery price (TikTok),"Only $23, you pay when it arrives",price_value,24.00,8800,104,5,3,0,0.00,USD
+2026-11-30,meta,meta-cmp-01,M-101,Galaxy demo (Meta),Your room becomes a galaxy in 5 minutes,demonstration,40.00,9100,268,12,10,6,138.00,USD
+2026-11-30,meta,meta-cmp-01,M-102,Bored at home (Meta),Bored at home every single night?,problem_solution,36.00,8000,119,5,3,2,46.00,USD
+2026-11-30,meta,meta-cmp-02,M-103,Happy families (Meta),"10,000 families already love it",social_proof,29.00,6800,133,10,3,1,23.00,USD
+2026-11-30,tiktok,tt-cmp-01,T-201,Galaxy demo (TikTok),Your room becomes a galaxy in 5 minutes,demonstration,45.00,20000,505,14,11,8,184.00,USD
+2026-11-30,tiktok,tt-cmp-01,T-202,Mystery unboxing (TikTok),You will not believe what arrived today,curiosity,26.00,15500,95,3,2,1,23.00,USD
+2026-11-30,tiktok,tt-cmp-02,T-203,Pay on delivery price (TikTok),"Only $23, you pay when it arrives",price_value,26.00,9200,112,4,2,0,0.00,USD

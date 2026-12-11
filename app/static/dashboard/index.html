@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>COD Agents</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%235a46e6'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('cod-theme');if(t)document.documentElement.dataset.theme=t;else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';if(localStorage.getItem('cod-sidebar')==='collapsed')document.documentElement.dataset.sb='collapsed'}catch(e){}</script>
+</head>
+<body>
+<a class="sr-only" href="#view" id="skip">Skip to content</a>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+    <div class="brand"><span class="brand-logo" aria-hidden="true">C</span><span class="brand-text">COD Agents<small>AI ops for cash on delivery</small></span></div>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="sidebar-foot"><span class="ver" id="side-foot"></span>
+      <button class="btn ghost icon-btn collapse-btn" id="collapse-btn" type="button" aria-label="Collapse sidebar" aria-pressed="false" title="Collapse sidebar"></button></div>
+  </aside>
+  <div class="side-scrim" id="side-scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <h1 id="page-title">Today</h1>
+      <button class="search-trigger" id="search-btn" type="button" aria-label="Search (Ctrl K)" aria-haspopup="dialog"><span class="st-icon"></span><span class="st-text">Search…</span><kbd>Ctrl K</kbd></button>
+      <span id="mode-badge" class="pill mode-badge" tabindex="0">Connecting…</span>
+      <button class="btn ghost icon-btn" id="theme-btn" type="button" aria-label="Toggle light / dark theme" title="Toggle theme"></button>
+    </header>
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Quick navigation"></nav>
+<div id="drawer-root"></div>
+<div id="modal-root"></div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">The dashboard needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
